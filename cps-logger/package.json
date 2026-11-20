@@ -1,0 +1,47 @@
+{
+  "name": "cps-logger",
+  "version": "1.0.0",
+  "description": "Portable, zero-dependency log capture: ring buffer, console/error/fetch mirroring, full LLM request/response logs, text export and an optional React hook.",
+  "type": "module",
+  "sideEffects": false,
+  "main": "./index.js",
+  "module": "./index.js",
+  "exports": {
+    ".": "./index.js",
+    "./react": "./src/react.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "src/",
+    "docs/",
+    "examples/",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md",
+    "test.mjs"
+  ],
+  "scripts": {
+    "test": "node test.mjs"
+  },
+  "keywords": [
+    "logger",
+    "react",
+    "console",
+    "ring-buffer",
+    "llm",
+    "debug"
+  ],
+  "license": "MIT",
+  "peerDependencies": {
+    "react": ">=18"
+  },
+  "peerDependenciesMeta": {
+    "react": {
+      "optional": true
+    }
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

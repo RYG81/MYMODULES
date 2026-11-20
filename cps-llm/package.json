@@ -1,0 +1,50 @@
+{
+  "name": "cps-llm",
+  "version": "1.0.0",
+  "description": "Portable, zero-dependency LLM client for React apps: streaming, provider registry, rate-limit queue, actionable errors and one-token model verification.",
+  "type": "module",
+  "sideEffects": false,
+  "main": "./index.js",
+  "module": "./index.js",
+  "exports": {
+    ".": "./index.js",
+    "./react": "./src/react.js",
+    "./providers": "./src/providers.js",
+    "./client": "./src/client.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "src/",
+    "docs/",
+    "examples/",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md",
+    "test.mjs"
+  ],
+  "scripts": {
+    "test": "node test.mjs"
+  },
+  "keywords": [
+    "llm",
+    "react",
+    "openai",
+    "ollama",
+    "streaming",
+    "sse",
+    "rate-limit"
+  ],
+  "license": "MIT",
+  "peerDependencies": {
+    "react": ">=18"
+  },
+  "peerDependenciesMeta": {
+    "react": {
+      "optional": true
+    }
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
