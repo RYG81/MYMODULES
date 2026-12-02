@@ -1,0 +1,18 @@
+{
+  "name": "@abs-studio/comfyui-integration",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Reusable ComfyUI backend and React client extracted from ABS Studio",
+  "license": "MIT",
+  "type": "commonjs",
+  "engines": { "node": ">=18" },
+  "exports": {
+    "./server": "./src/server.cjs",
+    "./client": { "types": "./src/client.d.mts", "default": "./src/client.mjs" },
+    "./react": { "types": "./src/react.d.mts", "default": "./src/react.mjs" }
+  },
+  "files": ["src", "lib", "README.md", "LICENSE"],
+  "peerDependencies": { "react": ">=18" },
+  "peerDependenciesMeta": { "react": { "optional": true } },
+  "scripts": { "test": "node --test test/*.test.cjs" }
+}
